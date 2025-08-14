@@ -1,0 +1,31 @@
+# 01 - Programa que mostra "Olá mundo!"
+print("Olá mundo!")
+
+# 02 - Programa que solicita dois números e calcula soma, subtração, multiplicação e divisão
+num1 = float(input("Digite o primeiro número: "))
+num2 = float(input("Digite o segundo número: "))
+soma = num1 + num2
+subtracao = num1 - num2
+multiplicacao = num1 * num2
+divisao = num1 / num2
+print(f"Soma: {soma}")
+print(f"Subtração: {subtracao}")
+print(f"Multiplicação: {multiplicacao}")
+print(f"Divisão: {divisao}")
+
+# 03 - Programa que converte metros para centímetros e milímetros
+metros = float(input("Digite o valor em metros: "))
+centimetros = metros * 100
+milimetros = metros * 1000
+print(f"{metros} metros equivalem a {centimetros} centímetros e {milimetros} milímetros")
+
+# 04 - Programa que solicita nome e idade
+nome = input("Digite seu nome: ")
+idade = int(input("Digite sua idade: "))
+print(f"Nome: {nome}, Idade: {idade}")
+
+# 05 - Programa que calcula a média de duas notas
+nota1 = float(input("Digite a primeira nota (0 a 10): "))
+nota2 = float(input("Digite a segunda nota (0 a 10): "))
+media = (nota1 + nota2) / 2
+print(f"A média aritmética é: {media}")
